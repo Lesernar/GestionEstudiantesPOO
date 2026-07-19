@@ -1,30 +1,28 @@
 /**
- * Clase que representa un estudiante.
+ * Clase base que representa a un estudiante.
+ * Contiene los atributos y métodos comunes.
  */
-public class estudiante{
+public class estudiante {
 
-    // Atributos
-    private String nombre;
-    private String matricula;
-    private String carrera;
+    protected String nombre;
+    protected String matricula;
+    protected String carrera;
 
-    // Constructor
+    /**
+     * Constructor de la clase base.
+     */
     public estudiante(String nombre, String matricula, String carrera) {
         this.nombre = nombre;
         this.matricula = matricula;
         this.carrera = carrera;
     }
 
-    // Método para mostrar la información
+    /**
+     * Muestra la información general del estudiante.
+     */
     public void mostrarInformacion() {
         System.out.println("Nombre: " + nombre);
         System.out.println("Matrícula: " + matricula);
         System.out.println("Carrera: " + carrera);
     }
-
-    // Método para cambiar la carrera
-    public void cambiarCarrera(String nuevaCarrera) {
-        this.carrera = nuevaCarrera;
-    }
 }
-

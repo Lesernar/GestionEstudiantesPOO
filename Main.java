@@ -1,31 +1,39 @@
+/**
+ * Clase principal.
+ * Aquí se crean objetos de las subclases para demostrar la herencia.
+ */
 public class Main {
 
     public static void main(String[] args) {
 
-        estudiante estudiante1 = new estudiante(
-                "Ana López",
-                "A001",
-                "Ingeniería en Sistemas"
-        );
+        estudiantelicenciatura alumno1 =
+                new estudiantelicenciatura(
+                        "Ana López",
+                        "A001",
+                        "Ingeniería en Sistemas",
+                        6);
 
-        estudiante estudiante2 = new estudiante(
-                "Carlos Pérez",
-                "A002",
-                "Administración"
-        );
+        estudianteposgrado alumno2 =
+                new estudianteposgrado(
+                        "Carlos Pérez",
+                        "P001",
+                        "Ciencias Computacionales",
+                        "Inteligencia Artificial");
 
-        estudiante1.mostrarInformacion();
+        System.out.println("===== Estudiante de Licenciatura =====");
 
-        System.out.println("--------------------------");
+        alumno1.mostrarInformacion();
 
-        estudiante2.mostrarInformacion();
+        alumno1.realizarServicioSocial();
 
-        System.out.println("--------------------------");
+        System.out.println();
 
-        estudiante2.cambiarCarrera("Contabilidad");
+        System.out.println("===== Estudiante de Posgrado =====");
 
-        System.out.println("Después del cambio:");
+        alumno2.mostrarInformacion();
 
-        estudiante2.mostrarInformacion();
+        alumno2.publicarArticulo();
+
     }
+
 }
